@@ -58,3 +58,6 @@ Propozycja zmiany dla poprawy balansu
 • Zwiększenie ataku Wojownika o 10 punktów dla każdej postaci. Podniesie to średni atak tej klasy z 70.0 do 80.0 (Rycerz A: 80, Rycerz B: 85, Rycerz C: 75).
 • Uzasadnienie zmiany. Wyrówna to szanse Wojownika w starciach z postaciami ofensywnymi bez konieczności osłabiania Maga i Łucznika.
 Jeśli chcesz, możemy przetestować tę zmianę w praktyce. Podaj wzór na obliczanie wyniku walki (lub kod symulacji w Pythonie), a sprawdzę, jak zmienią się wygrane poszczególnych klas po wprowadzeniu poprawki.
+
+Własny wniosek dotyczący zaproponowanej zmiany balansu gry:
+Według mnie propozycja zwiekszenia ataku jest za prosta i przez to gra tez nie mialaby wariacji. Zaproponowalbym zwiekszenie obrony u rycerzy dopuki nie dogonią reszte w balansie.
