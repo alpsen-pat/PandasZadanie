@@ -1,0 +1,60 @@
+Wyniki przekazane do AI:
+ postac     klasa  atak  obrona  wygrane
+0   Rycerz A  Wojownik    70      90        6
+1   Rycerz B  Wojownik    75      85        7
+2   Rycerz C  Wojownik    65      95        5
+3      Mag A       Mag    95      35        8
+4      Mag B       Mag   100      30        7
+5      Mag C       Mag    90      40        6
+6  Lucznik A   Lucznik    85      50        7
+7  Lucznik B   Lucznik    82      55        6
+8  Lucznik C   Lucznik    88      45        8
+0     Rycerz A
+1     Rycerz B
+2     Rycerz C
+3        Mag A
+4        Mag B
+5        Mag C
+6    Lucznik A
+7    Lucznik B
+8    Lucznik C
+Name: postac, dtype: object
+83.33333333333333
+8
+      postac     klasa  atak  obrona  wygrane
+1   Rycerz B  Wojownik    75      85        7
+3      Mag A       Mag    95      35        8
+4      Mag B       Mag   100      30        7
+6  Lucznik A   Lucznik    85      50        7
+8  Lucznik C   Lucznik    88      45        8
+      postac     klasa  atak  obrona  wygrane
+4      Mag B       Mag   100      30        7
+3      Mag A       Mag    95      35        8
+5      Mag C       Mag    90      40        6
+8  Lucznik C   Lucznik    88      45        8
+6  Lucznik A   Lucznik    85      50        7
+7  Lucznik B   Lucznik    82      55        6
+1   Rycerz B  Wojownik    75      85        7
+0   Rycerz A  Wojownik    70      90        6
+2   Rycerz C  Wojownik    65      95        5
+klasa
+Wojownik    70.0
+Lucznik     85.0
+Mag         95.0
+Name: atak, dtype: float64
+91.66666666666667
+
+Pytanie zadane AI:
+Ktora klasa postaci wydaje ci sie najsilniejsza i dlaczego? 
+Zaproponuj jedną zmiane statystyk ,ktora poprawilaby balans gry.
+
+Odpowiedź otrzymana od AI:
+Najlepsze wyniki w grze osiągają Mag oraz Łucznik, ponieważ obie te klasy zdobyły po 21 wygranych (średnio 7.0 na postać). Za najsilniejszą klasę pod kątem wpływu na rozgrywkę uznaję jednak Maga.
+Dlaczego Mag (ex aequo z Łucznikiem) jest najsilniejszy?
+• Dominacja statystyki ataku. W tej grze atak ma wyraźnie większy wpływ na zwycięstwo niż obrona, a Mag ma najwyższy średni atak wynoszący 95.0.
+• Niska skuteczność pancerza. Wojownik posiada najwyższą łączną pulę statystyk (160.0), ale mimo ogromnej obrony (90.0) przegrywa najczęściej.
+• Wysoka efektywność punktowa. Mag wygrywa tyle samo starć co Łucznik (21), dysponując najmniejszą sumą punktów bazowych ze wszystkich klas (130.0).
+Propozycja zmiany dla poprawy balansu
+• Zwiększenie ataku Wojownika o 10 punktów dla każdej postaci. Podniesie to średni atak tej klasy z 70.0 do 80.0 (Rycerz A: 80, Rycerz B: 85, Rycerz C: 75).
+• Uzasadnienie zmiany. Wyrówna to szanse Wojownika w starciach z postaciami ofensywnymi bez konieczności osłabiania Maga i Łucznika.
+Jeśli chcesz, możemy przetestować tę zmianę w praktyce. Podaj wzór na obliczanie wyniku walki (lub kod symulacji w Pythonie), a sprawdzę, jak zmienią się wygrane poszczególnych klas po wprowadzeniu poprawki.
